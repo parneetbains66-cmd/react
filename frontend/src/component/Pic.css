@@ -1,0 +1,32 @@
+*{
+    margin: 0px;
+    padding: 0px;
+   
+}
+.photo img{
+    height: auto;
+    width: 800px;
+    object-fit: cover;
+    margin: auto;
+    margin-top: 60px;
+    margin-bottom: 40px;
+}
+
+
+.para button{
+    background-color: #37D;
+    color: azure;
+    height: 50px;
+    width: 200px;
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-bottom: 100px;
+    
+}
+.para h4{
+    margin-bottom:20px;
+    font-size:30px ;
+}
+.para p{
+    font-size: 20px;
+}

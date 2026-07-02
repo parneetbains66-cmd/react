@@ -1,0 +1,68 @@
+
+.jaap h3{
+    padding: 100px;
+}
+.box{
+    display: flex;
+    justify-content: left;
+    text-align: left;
+    padding: 100px;
+    gap: 100px;
+}
+ .p12 a{
+    color: dodgerblue;
+    cursor: pointer;
+    
+}
+.p22 a{
+    color:  dodgerblue;
+    cursor: pointer;
+}
+.boy {
+    display: flex;
+    justify-content: center;
+    text-align:left;
+    padding: 80px;
+    gap: 50px;
+    
+    
+}
+.p21 img{
+height: 350px;
+width: 350px;
+border-radius: 200px;
+}
+.gaap h4{
+    margin-top: 20px;
+    margin-bottom: 0 px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    
+}
+.p22{
+    padding: 50px;
+    justify-content: center;
+}
+.p21 h2{
+    justify-content: center;
+    text-align: center;
+}
+.p21 p{
+    justify-content: center;
+    text-align: center;
+
+}
+.pp{
+    display: flex;
+    padding: 50px;
+    gap: 150px;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 100px;
+}
+.uncle img{
+    height: 190px;
+width: 190px;
+border-radius: 200px;
+
+}

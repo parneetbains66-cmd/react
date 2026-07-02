@@ -1,0 +1,50 @@
+.product{
+    padding: 50px;
+    border-bottom: 1px solid #6666 ;
+
+}
+.product a{
+      color: dodgerblue;
+}
+.imgkite{
+    display: flex;
+    padding: 100px;
+    gap: 50px;
+}
+.ikite img{
+    height: 300px;
+    width: 500px;
+    
+}
+.skite{
+text-align: left;
+}
+.icon{
+    display: flex;
+}
+.arrows a{
+    display: flex;
+    color: dodgerblue;
+}
+.sec{
+    display: flex;
+   padding: 50px;
+   gap: 40px;
+}
+.console{
+    text-align: left;
+    margin-top: 150px;
+}
+.console a{
+    display: flex;
+    color: dodgerblue;
+}
+.sec img{
+    height: 500px;
+    width: 1000px;
+    margin-bottom: 50px;
+}
+.scr{
+    text-align: left;
+    gap: 100px;
+}

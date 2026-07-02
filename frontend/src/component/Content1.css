@@ -1,0 +1,39 @@
+*{
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+.work2 img{
+    object-fit: cover;
+    height: 500px;
+    width: 700px;
+    display: flex;
+    margin-bottom: 10px;
+
+}
+.work{
+    display: flex;
+    
+}
+.work1{
+    text-align: left;
+
+}
+.work2 a{
+    margin-left: 40px;
+    color: dodgerblue;
+    
+}
+.set1 {
+    display: flex;
+    
+}
+.set1 a{
+    display: flex;
+}
+.hy{
+    margin-top: 20px;
+}
+.hy a{
+    color: dodgerblue;
+    cursor: pointer;
+}

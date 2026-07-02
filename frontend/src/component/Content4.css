@@ -1,0 +1,70 @@
+.line{
+    display: flex;
+    text-align: center;
+    gap: 25px;
+    margin-bottom: 30px;
+    padding: 10px;
+    font-size: 15px;
+    justify-content: center;
+}
+.paragraph p{
+    font-size: 12px;
+    padding-top: 5px;
+}
+ .paragraph{
+    margin-top: 50px;
+    text-align: left;
+    padding-left: 20px;   
+}
+.scroll {
+    display: flex;
+    gap: 25px;
+    text-align: center;
+    justify-content: center;
+    margin-top: 20px;
+    font-size: 12px;
+    cursor: pointer;
+}
+.part2 h4{
+    padding: 10px;
+
+}
+.part2 p{
+    padding: 5px;
+}
+.link-1{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    padding-left: 0%;
+    padding-top: 30px;
+    border-bottom: 1px solid #6666;
+}
+.link{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    padding-left: 0%;
+    padding-top: 30px;
+}
+.help{
+    gap: 20px;
+}
+.help img{
+    height: 37px;
+    width: 100px;
+    padding: 5px;
+}
+.full{
+    background-color:whitesmoke;
+    
+}
+.part1{
+    margin-top: 20px;
+}
+.paragraph a{
+    color: dodgerblue;
+    cursor: pointer;
+
+
+}

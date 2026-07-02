@@ -1,0 +1,146 @@
+.charge{
+    margin: 80px;
+    text-align: center;
+}
+.charge h6{
+    font-size: 28px;
+    color: #424242;
+}
+.charge p{
+    padding: 30px;
+    font-size: 24px;
+    color: #666666;
+}
+.twenty{
+    display: flex;
+    gap: 20px;
+  
+}
+.free{
+    padding: 0px 20px 20px 20px;
+    text-align: center;
+    line-height: 30px;
+}
+.free img{
+    height: 185px;
+    width: 280px;
+}
+.free h6{
+    font-size: 25px;
+    color: #424242;
+    padding: 20px 0px 0px 0px;
+}
+.free p{
+    font-size: 20px;
+    padding: 20px 0px;
+    color: #666666;
+}
+caption{
+    font-size: 30px;
+    text-align: left;
+    padding: 30px;
+}
+.hello {
+    width: 990px;
+    height: 720px;
+     table-layout: auto;
+     justify-content: left;
+     text-align: left;
+}
+.sony{
+    border-bottom: 1px soild #666666;
+}
+.sony{
+    width: 200px;
+}
+.sony tr:nth-child(even){
+    background-color: white;
+}
+.sony tr:nth-child(odd){
+    background-color: whitesmoke;
+}
+.sony td{
+    padding: 18px;
+    height: 80px;
+    width: 230px;
+}
+.sony,th{
+    border-bottom:1px solid #666666 ;
+}
+span{
+    text-align: center;
+    font-size: 28px;
+   
+}
+.sony {
+    width: 990px;
+    margin: 100px 200px 50px 10px;
+    table-layout: auto;
+}
+.data{
+    padding: 18px;
+    height: 30px;
+    width: 230px;
+}
+.sony,th{
+    border-bottom:1px solid #666666 ;
+}
+.extra{
+    font-size: 20px;
+    border-left:8px solid rgb(135, 152, 235);
+    background-color: rgb(240, 248, 255);
+    height:25px;
+    width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+}
+.small{
+    font-size: 14px;
+    color: #666666;
+    text-align: left;
+    padding: 25px 0px 20px 0px;
+}
+.learn{
+    font-size: 14px;
+    color: #666666;
+    margin: 0px 200px;
+}
+.explain{
+    margin:  20px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.this{
+    text-align: left;
+    width: 550px;
+    padding-top: 0px;
+    margin-top: 0px;
+}
+.written {
+    font-size: 25px;
+    color: #424242;
+justify-content: left;
+text-align: left;
+margin-left: 90px;
+
+    
+}
+.this p{
+    font-size: 18px ;
+    color: #424242;
+    padding: 20px 0px;
+}
+.this a{
+    font-size: 14px;
+    color: #424242;
+    line-height: 20px;
+    
+}
+ul{
+    color:#424242;
+    font-size: 14px;
+    padding: 20px 0px;
+    line-height: 20px;
+}

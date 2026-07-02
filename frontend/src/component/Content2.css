@@ -1,0 +1,73 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.pic1{
+    display: flex;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size:19px;
+    margin-top: 120px;
+    margin-bottom: 120px;
+}
+.pic1 img{
+    height: auto;
+    width: 200px;
+}
+.pic2 {
+    display: flex;
+
+}
+.pic2 img{
+    height: auto;
+    width: 150px;
+}
+.left{
+    text-align: left;
+}
+.left a{
+    color: dodgerblue;
+    cursor: pointer;
+}
+.versity{
+    display: flex;
+    margin-top: 50px;
+    gap: 60px;
+}
+.versity img{
+    height: 350px;
+    width: 400px;
+    padding: 20px;
+}
+.work4{
+    margin-top: 50px;
+    text-align: left;
+    padding: 50px;
+
+}
+.work4 p{
+    margin-top: 10px;
+
+}
+.work4 a{
+    color: dodgerblue;
+
+
+}
+.arrow1 a{
+    display: flex;
+}
+.pic1 a{
+    color: dodgerblue;
+    cursor: pointer;
+}
+/* .jji{
+    display: flex;
+    
+}
+.jji p{
+    font-size: 10px;
+justify-content: center;
+text-align: center;
+padding:20px;
+display: flex;
+} */
